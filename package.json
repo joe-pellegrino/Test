@@ -1,0 +1,14 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "A sample Node.js app",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node src/index.test.js"
+  },
+  "keywords": [],
+  "author": "Joe Pellegrino",
+  "license": "MIT"
+}
